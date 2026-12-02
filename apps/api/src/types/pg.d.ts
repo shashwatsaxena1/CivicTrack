@@ -1,6 +1,6 @@
 /**
  * Minimal PostgreSQL client types for the API workspace.
- * This avoids TS7016 when @types/pg is not present in the pnpm lockfile.
+ * This avoids 1 TS7016 when @types/pg is not present in the pnpm lockfile.
  * The runtime dependency remains the official `pg` package.
  */
 declare module 'pg' {
